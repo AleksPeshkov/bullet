@@ -21,6 +21,7 @@ pub enum DiffableFromOutput {
     HardTanh = 6,
     LeakyHardTanh = 7,
     Square = 8,
+    SmoothStep = 9,
 }
 
 pub trait BaseOperations {
