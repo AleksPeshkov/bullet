@@ -23,6 +23,7 @@ pub enum DiffableFromOutput {
     Square = 8,
     SmoothStep = 9,
     LeakySCReLU = 10,
+    SignedSquare = 11,
 }
 
 pub trait BaseOperations {
